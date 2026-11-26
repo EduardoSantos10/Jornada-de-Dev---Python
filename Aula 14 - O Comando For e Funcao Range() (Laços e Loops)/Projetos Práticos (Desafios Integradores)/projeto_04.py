@@ -1,0 +1,30 @@
+# PROJETO 04: VALIDADOR DE POOL DHCP
+
+# DECLARE O NOME/NÚMERO DO ENDEREÇO DE POOL
+pool = "Pool-Escritorio-192-168-12-"
+
+# INFORME AS CONSTANTES ACUMULADORAS PARA GUARDAR OS VALORES DO IF-ELIF-ELSE
+END_LIVRES = 0
+END_CONCEDIDO = 0
+END_CONFLITANTE = 0
+
+# INICIE O LAÇO
+for i in range(100, 151):
+    print(f"Analisando o octeto {i}") # MENSAGEM QUE ESTÁ ANALISANDO OCTETO DE 100 A 150
+
+    # SE O CONTADOR FOR MAIOR OU IGUAL A 100 OU MENOS OU IGUAL A 120
+    if i >= 100 and i <= 120:
+        estado = "LIVRE" # ESTADO DELE É LIVRE
+        END_LIVRES += 1 # ACUMULA EM END_LIVRES
+    
+    # SE CASO ELE FOR MAIOR OU IGUAL A 121 E MENOR OU IGUAL A 131    
+    elif i >= 121 and i <= 131:
+        estado = "OCUPADO" 
+        END_CONCEDIDO += 1 # ELE ESTÁ OCUPADO E ACUMULA EM END_CONCEDIDO
+        
+    else: # SENÃO
+        estado = "CONFLITANTE"
+        END_CONFLITANTE += 1 # ELE ACUMULA EM END_CONFLITANTE
+        
+# ELE EMITE MENSAGEM MOSTRANDO O POOL, INFORMA A QUANTIDADE DE POOLS ANALISADO, E MOSTRA QUANTOS ESTÃO LIVRE, QUANTOS ESTÃO OCUPADOS E CONFLITANTES.        
+print(f" O numero de pool {pool}, foi avaliado cerca de {i} endereços e atualmente possui: {END_LIVRES} endereços livres, {END_CONCEDIDO} endereços ocupados e {END_CONFLITANTE} endereços com conflitos.")
