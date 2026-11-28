@@ -1,0 +1,9 @@
+# EXERCICIO 01: IGNORAR NÚMEROS PARES EM UMA CONTAGEM
+
+# LAÇO PARA PERCORRER 1 ATE 20
+for i in range(1, 21):
+    
+    # FORMULA PARA VERIFICAR SE UM NÚMERO DIVISIVEL POR 2 É IGUAL A 0
+    if i % 2 == 0: # NÚMERO PAR
+        continue # NESSE CASO, ELE IRÁ PULAR OS NÚMEROS PARES
+    print(f"Número impresso: {i}") # IMPRIMINDO NÚMEROS

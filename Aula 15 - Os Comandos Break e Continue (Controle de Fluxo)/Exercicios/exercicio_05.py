@@ -1,0 +1,20 @@
+# EXERCICIO 05: SOMAR APENAS VALORES POSITIVOS
+
+# DECLARE O ACUMULADOR PARA SOMAR OS NUḾEROS DIGITADOS
+s = 0
+
+# INICIE O LAÇO PARA PERCORRER DE 1 A 5
+for i in range(1, 6):
+    
+    # SOLICITE O NÚMERO AO USUÁRIO
+    numero = int(input("Informe um número: "))
+    
+    # SE NÚMERO FOR MENOR OU IGUAL A 0
+    if numero <= 0:
+        continue # CASO SEJA, O CONTINUE ABORTA ESTA EXECUÇÃO
+
+    # CADA NÚMERO QUE NÃO ATENDER A REQUIIÇÃO, IRÁ ACUMULAR NA VARIÁVEL E SOMA JUNTO COM OUTROS DIGITADOS
+    s += numero
+
+# IMPRIMI O RESULTADO DOS NÚMEROS DIGITADOS
+print(f"A soma do números digitados é: {s}")
