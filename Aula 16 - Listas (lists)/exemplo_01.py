@@ -1,0 +1,28 @@
+# EXEMPLO 01:
+
+# DECALRE UMA LISTA VAZIA
+l = []
+
+# DECALRE UMA VAR PARA SOMAR OS NÚMEROS DIGITADOS
+s = 0
+
+# VOCÊ IRÁ CRIAR UM LAÇO COM 5 REPETIÇÕES PARA SOLICITAR OS 5 NÚMEROS:
+for i in range(5):
+    dado = int(input("Digite um número inteiro: ")) # INFORME O NÚMERO INTEIRO
+    
+    # INSIRA OS NÚMEROS DIGITADOS NESTA LISTA COM O .APPEND()
+    l.append(dado)
+    
+    # USE O INCREMENTADOR DE SOMA PARA AO MESMO TEMPO QUE INSERIR OS NÚMEROS, REALIZAR A SOMA DELES
+    s += dado
+
+# DECLARE A MÉDIA, E ATRIBUA A ELA O VALOR SOMA DIVIDIDO POR 5
+media = s / 5
+
+# DECLARE UM LAÇO PARA CADA ELEMENTO EM V
+for elem in l:
+    # IMPRIMA O NÚMEROS DO ELEMENTO EM L
+    print(elem, end=" ")
+
+# MOSTRE A MÉDIA DOS NÚMEROS:
+print(f"A média dos elementos: {media}")
