@@ -1,0 +1,13 @@
+# EXERCICIO 01: LISTA DE COMANDOS OU TAREFAS
+
+# CRIE UMA LISTA COM 4 ELEMENTOS
+comandos = ["status", "ping", "sync", "sair"]
+
+# IMPRIMA O PRIMEIRO ELEMENTO
+print(comandos[0])
+
+# IMPRIMA O ÚLTIMO ELEMENTO UTILIZANDO UM INDICE NEGATIVO
+print(comandos[-1])
+
+# IMPRIMA O TAMANHO DESTA LISTA DE ELEMENTOS
+print(len(comandos))

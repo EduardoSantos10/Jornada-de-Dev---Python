@@ -1,0 +1,13 @@
+# EXERCICIO 02: ATUALIZANDO UM ITEM
+
+# DECLARE UMA LISTA COM ELEMENTOS INTEIROS
+notas = [1, 2, 3, 4, 5]
+
+# REALIZE A REMOÇÃO DO ELEMENTO NO INDICE 2
+notas.pop(2)
+
+# INSIRA UM VALOR NO INDICE 2
+notas.insert(2, 100)
+
+# IMPRIMA ESTA LISTA ATUALIZADA
+print(f"A lista dos elementos atualizados é: {notas}")
